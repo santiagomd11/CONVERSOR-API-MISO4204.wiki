@@ -1,1 +1,17 @@
-Welcome to the Entrega-1---MISO4204 wiki!
+## Analisis de capacidad (link al archivo pdf):
+
+[https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EXgh8eHVz4ROuxSd1zCxupEBwSe8oj5H_yqaTuEwUpX9bg?e=FjtV00](https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EXgh8eHVz4ROuxSd1zCxupEBwSe8oj5H_yqaTuEwUpX9bg?e=FjtV00)
+
+## Arquitectura de la aplicacion: 
+
+[https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ETIrSOTznjxPt__2FSsyL9YBeWvTC-k8dGWVyAft1OZTEQ?e=HDlhE0](https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ETIrSOTznjxPt__2FSsyL9YBeWvTC-k8dGWVyAft1OZTEQ?e=HDlhE0)
+
+## Documentacion API postman: 
+
+[https://documenter.getpostman.com/view/30638131/2s9YRCWAuu](https://documenter.getpostman.com/view/30638131/2s9YRCWAuu)
+
+## Video sustentacion: 
+
+[https://uniandes-my.sharepoint.com/:v:/g/personal/vs_montano_uniandes_edu_co/EYQ0JVKuHPBNn2sMhLLn_mQBfJ2L4oOiyV7hmSuj0rzrvw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=FCgQfl](https://uniandes-my.sharepoint.com/:v:/g/personal/vs_montano_uniandes_edu_co/EYQ0JVKuHPBNn2sMhLLn_mQBfJ2L4oOiyV7hmSuj0rzrvw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=FCgQfl)
+
+
