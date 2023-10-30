@@ -1,3 +1,13 @@
+## ENTREGA SEMANA 2
+* Documento de arquitectura: 
+[https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EZ4RTDJCvKVBvXzGgEAMGj4BG6a9xKcU31nazTNv_XiQKg?e=OliRMN](https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EZ4RTDJCvKVBvXzGgEAMGj4BG6a9xKcU31nazTNv_XiQKg?e=OliRMN)
+* Documento escenarios de prueba: 
+[https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EYyaqEk-7uNLkDlwfMxB7mAB2iJzMhh7DzU-8odZPun7wQ?e=B8ebaM](https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EYyaqEk-7uNLkDlwfMxB7mAB2iJzMhh7DzU-8odZPun7wQ?e=B8ebaM)
+* Demo y ejecucion de escenarios de prueba: 
+[https://uniandes-my.sharepoint.com/:v:/g/personal/vs_montano_uniandes_edu_co/Edh1V_qOggJDvpNzRSfpyRQBOWuEZ499ZcCu1_H-h8EDjA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Jx2acJ](https://uniandes-my.sharepoint.com/:v:/g/personal/vs_montano_uniandes_edu_co/Edh1V_qOggJDvpNzRSfpyRQBOWuEZ499ZcCu1_H-h8EDjA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Jx2acJ)
+
+## ENTREGA SEMANA 1
+
 * Analisis de capacidad (link al archivo pdf):
 
 [https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EXgh8eHVz4ROuxSd1zCxupEBwSe8oj5H_yqaTuEwUpX9bg?e=FjtV00](https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EXgh8eHVz4ROuxSd1zCxupEBwSe8oj5H_yqaTuEwUpX9bg?e=FjtV00)
