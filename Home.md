@@ -2,7 +2,8 @@
 
 * Repositorio capa batch: 
 [https://github.com/santiagomd11/CONVERSOR-BATCH-MISO4204](https://github.com/santiagomd11/CONVERSOR-BATCH-MISO4204)
-* Documento de arquitectura: 
+
+* Documento de arquitectura: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/EesmYKuNpT1PuDNUnk7u9u4Byp98ILnjXyZUbRDxxngXlw
 
 
 * Análisis de capacidad: 
