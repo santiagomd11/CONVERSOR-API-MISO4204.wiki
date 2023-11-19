@@ -1,3 +1,16 @@
+## ENTREGA SEMANA 6
+
+* Repositorio capa batch: 
+[https://github.com/santiagomd11/CONVERSOR-BATCH-MISO4204](https://github.com/santiagomd11/CONVERSOR-BATCH-MISO4204)
+* Documento de arquitectura: 
+
+
+* Análisis de capacidad: 
+
+
+* Demo y ejecución de escenarios de prueba: 
+
+
 ## ENTREGA SEMANA 5
 
 * Repositorio capa batch: 
