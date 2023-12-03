@@ -1,3 +1,15 @@
+## ENTREGA SEMANA 8
+
+* Repositorio capa batch: 
+[https://github.com/santiagomd11/CONVERSOR-BATCH-MISO4204](https://github.com/santiagomd11/CONVERSOR-BATCH-MISO4204)
+
+* Documento de arquitectura: https://uniandes-my.sharepoint.com/:b:/g/personal/vs_montano_uniandes_edu_co/ESUECdTQ1VBFvU5nxbKwsWkBprFyknaBfOv0tsTGtn3R4Q
+
+* Análisis de capacidad:
+
+* Demo y ejecución de escenarios de prueba:
+
+
 ## ENTREGA SEMANA 6
 
 * Repositorio capa batch: 
